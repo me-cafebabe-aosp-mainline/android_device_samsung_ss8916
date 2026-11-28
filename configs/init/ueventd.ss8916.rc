@@ -5,3 +5,6 @@
 
 firmware_directories /vendor/firmware_mnt/image/ /vendor/firmware-modem/image/ /mnt/vendor/firmware/ /odm/firmware/
 modalias_handling enabled
+
+# Touchkey LED
+/sys/class/leds/tm2-touchkey	brightness	0664	system	system
